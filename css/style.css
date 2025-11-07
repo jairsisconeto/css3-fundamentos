@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px 50px;
+    margin-bottom: 20px;
+    border-bottom: 5px solid #0056b3;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+header .subtitle {
+    margin: 0;
+    font-size: 1em;
+    font-weight: normal;
+}
+
+/* Estilo para Títulos em Negrito (Requisito) */
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+/* Container Principal e Layout Flexível */
+.main-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Box de Conteúdo com Borda Arredondada (Requisito) */
+.content-box {
+    flex-grow: 1;
+    background-color: white;
+    padding: 20px;
+    border: 2px dashed #007bff; /* Borda estilo similar */
+    border-radius: 15px; /* Cantos Arredondados (Requisito) */
+    margin-right: 20px;
+}
+
+/* Título com Sombra (Requisito) */
+.title-shadow {
+    text-shadow: 2px 2px 4px #aaa;
+    color: #333;
+    font-size: 1.8em;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Divisão do Texto em Colunas (Requisito) */
+.text-columns {
+    column-count: 2;
+    column-gap: 40px;
+    text-align: justify;
+    margin: 20px 0;
+}
+
+.text-columns p {
+    margin-top: 0;
+}
+
+/* Barra Lateral (Sidebar) */
+.sidebar {
+    width: 150px;
+    padding-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #ccc;
+}
+
+.sidebar li {
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #ccc;
+}
+
+.sidebar li:last-child {
+    border-bottom: none;
+}
+
+.sidebar a {
+    display: block;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.sidebar a:hover {
+    background-color: #e0e0e0;
+}
+
+/* Estilo para Imagens */
+.image-section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+.image-section .caption {
+    font-size: 0.8em;
+    text-align: center;
+    color: #666;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9em;
+}
