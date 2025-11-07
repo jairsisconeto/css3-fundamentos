@@ -18,4 +18,4 @@ O layout e a estilização da página foram construídos utilizando os seguintes
 
 Você pode acessar a página final hospedada no GitHub Pages através do link:
 
-**Link:** `[INSERIR O LINK DO GITHUB PAGES AQUI]`
+**Link:** `https://jairsisconeto.github.io/css3-fundamentos/`
